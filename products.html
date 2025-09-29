@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Products - Delight Coffee Store</title>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    <span class="logo-text">Delight Coffee</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link active">Products</a>
+                    <a href="about.html" class="nav-link">About</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Products Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Products</h1>
+            <p class="page-subtitle">Explore our carefully curated selection of premium coffee and accessories</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="brewed">Brewed Coffee</button>
+                <button class="filter-btn" data-category="espresso">Espresso</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                <!-- Example Products with Images -->
+                <div class="product-card" data-category="brewed">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.BSP4bZJ0kWXLzrBgU_L0IQHaE8?pid=Api&P=0&h=180" alt="Americano Coffee" class="product-image">
+                    <h3>Americano</h3>
+                    <p>Rich, bold brewed coffee with smooth taste.</p>
+                </div>
+
+                <div class="product-card" data-category="espresso">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.dByRjIi_hqH-mFGU4-mkPwHaE8?pid=Api&P=0&h=180" alt="Espresso Shot" class="product-image">
+                    <h3>Espresso</h3>
+                    <p>Strong and aromatic espresso shot.</p>
+                </div>
+
+                <div class="product-card" data-category="espresso">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.UyWdgy2PeY26CFIMrAFaXgHaE7?pid=Api&P=0&h=180" alt="Cappuccino" class="product-image">
+                    <h3>Cappuccino</h3>
+                    <p>Perfect balance of espresso, steamed milk, and foam.</p>
+                </div>
+
+                <div class="product-card" data-category="brewed">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.GvMM0-_vS_Xw9YJgab1M0wHaE8?pid=Api&P=0&h=180" alt="Latte" class="product-image">
+                    <h3>Latte</h3>
+                    <p>Creamy latte for a smooth coffee experience.</p>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.Q5RSz1zumhPTrFvzcu_IwgHaE8?pid=Api&P=0&h=180" alt="French Press" class="product-image">
+                    <h3>French Press</h3>
+                    <p>Classic brewing accessory for coffee lovers.</p>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.XXdexrGCP5E39AsyVHAYYwHaE8?pid=Api&P=0&h=180" alt="Coffee Mug" class="product-image">
+                    <h3>Ceramic Coffee Mug</h3>
+                    <p>Stylish mug to enjoy your favorite coffee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="product-image-placeholder" id="modalImage"></div>
+                </div>
+                <div class="modal-details">
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-category" id="modalCategory"></p>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-description" id="modalDescription"></p>
+                    <div class="modal-features" id="modalFeatures"></div>
+                    <button class="btn btn-primary btn-full">Add to Cart</button>
+                </div>
+           
